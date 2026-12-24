@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>For My Favorite Person</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,600&family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <!-- فروع الورد على الجانبين -->
+  <div class="floral-border left"></div>
+  <div class="floral-border right"></div>
+
+  <!-- الأغنية -->
+  <audio id="bg-music" loop>
+    <source src="../audio/song.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- زرار الصوت العائم -->
+  <button class="audio-fab" id="audio-btn" title="تشغيل/إيقاف الموسيقى">
+    <div class="eq-bars"><span></span><span></span><span></span></div>
+  </button>
+
+  <div class="app-container">
+
+    <!-- 1. شاشة الظرف والباسورد -->
+    <section id="envelope-screen" class="screen active">
+      <div class="open-me-text">open me!</div>
+
+      <div class="envelope-wrapper" id="envelope-btn">
+        <div class="envelope-body">
+          <div class="envelope-flap"></div>
+          <div class="wax-seal">
+            <span>❤</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- مربع الباسورد الأنيق -->
+      <div class="pw-box" id="pw-box">
+        <input type="password" id="pw-input" class="pw-input" placeholder="••••" inputmode="numeric" maxlength="8">
+        <button class="pill-btn" id="unlock-btn">UNLOCK</button>
+        <div class="error-msg" id="error-msg"></div>
+      </div>
+    </section>
+
+    <!-- المحتوى الرئيسي بعد الفتح -->
+    <main id="main-content">
+
+      <!-- 2. الهيرو (الاسم + الظرف المفتوح بصور) -->
+      <section class="section hero-section">
+        <p class="small-caps">TO THE MOST BEAUTIFUL GIRL!</p>
+        <h1 class="script-name">My Love</h1>
+        <p class="small-caps sub">HAPPY NEW YEAR, LOVE</p>
+
+        <div class="open-envelope-photos">
+          <div class="photo-pop left">
+            <img src="../images/photo.jpeg" alt="Memory">
+          </div>
+          <div class="photo-pop right">
+            <img src="../images/photo.jpeg" alt="Memory">
+          </div>
+          <div class="envelope-pocket"></div>
+        </div>
+
+        <a href="#video-section" class="pill-btn">I LOVE U</a>
+      </section>
+
+      <!-- 3. كارت الفيديو / الذكريات -->
+      <section class="section" id="video-section">
+        <div class="media-card">
+          <img src="../images/photo.jpg" alt="Our Moment">
+          <button class="play-overlay" id="play-media-btn">▶</button>
+          <p class="media-caption">the little things.</p>
+        </div>
+      </section>
+
+      <!-- 4. كارت الرسالة (الورق القديم + ختم القلب) -->
+      <section class="section" id="letter-section">
+        <div class="letter-paper">
+          <div class="heart-seal">❤</div>
+          <h2 class="letter-heading">To my favorite person,</h2>
+          <div id="typewriter-text"></div>
+        </div>
+      </section>
+
+      <!-- 5. عداد الوقت (بقالنا سوا من 13/6/2025) -->
+      <section class="section" id="counter-section">
+        <h2 class="section-serif">بقالنا سوا</h2>
+        <div class="counter-grid">
+          <div class="counter-box">
+            <div class="counter-num" id="days">0</div>
+            <div class="counter-label">يوم</div>
+          </div>
+          <div class="counter-box">
+            <div class="counter-num" id="hours">0</div>
+            <div class="counter-label">ساعة</div>
+          </div>
+          <div class="counter-box">
+            <div class="counter-num" id="minutes">0</div>
+            <div class="counter-label">دقيقة</div>
+          </div>
+          <div class="counter-box">
+            <div class="counter-num" id="seconds">0</div>
+            <div class="counter-label">ثانية</div>
+          </div>
+        </div>
+        <p class="small-caps sub">وكل ثانية بتعدي بحبك أكتر</p>
+      </section>
+
+      <!-- 6. معرض الصور (MY FAV PICS OF YOU) -->
+      <section class="section" id="gallery-section">
+        <h2 class="gallery-title">MY FAV PICS<br>OF YOU</h2>
+
+        <div class="polaroid-grid">
+          <div class="polaroid p1">
+            <img src="../images/photo.jpg" alt="Pic 1">
+          </div>
+          <div class="polaroid p2">
+            <img src="../images/photo.jpg" alt="Pic 2">
+          </div>
+          <div class="polaroid p3">
+            <img src="../images/photo.jpg" alt="Pic 3">
+          </div>
+          <div class="polaroid p4">
+            <img src="../images/photo.jpg" alt="Pic 4">
+          </div>
+        </div>
+
+        <button class="pill-btn" id="read-again-btn">READ IT AGAIN</button>
+      </section>
+
+    </main>
+  </div>
+
+  <script src="../js/script.js"></script>
+</body>
+</html>
